@@ -3,130 +3,278 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Matheus Gonçalves | Designer & UX</title>
+    <title>Matheus Gonçalves | Design Esportivo</title>
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@400;600;700&family=Poppins:ital,wght@0,400;1,400;1,500&display=swap" rel="stylesheet">
+    <!-- Fontes e Ícones -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <!-- ================= HEADER ================= -->
-    <header class="header">
-        <div class="container nav-container">
-            <h2 class="logo">M.G</h2>
-
-            <nav class="nav">
-                <ul class="nav-links">
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#portfolio">Portfólio</a></li>
-                    <li><a href="#servicos">Serviços</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
+    <!-- CABEÇALHO / HOME -->
+    <header id="inicio">
+        <div class="nav-container">
+            <div class="logo">
+                <span>MG</span>
+            </div>
+            <nav class="desktop-menu">
+                <a href="#inicio">INÍCIO</a>
+                <a href="#sobre">SOBRE</a>
+                <a href="#portfolio">PORTFÓLIO</a>
+                <a href="#servicos">SERVIÇOS</a>
+                <a href="#contato">CONTATO</a>
             </nav>
+            <div class="menu-hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
 
-            <div class="menu-toggle" id="menu-toggle">
-                ☰
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="subtitle-tag">Matheus Gonçalves</span>
+                <h1>TRANSFORMANDO IDEIAS EM IDENTIDADE VISUAL <span class="highlight">VENCEDORA.</span></h1>
+                <p>Designer Gráfico, Branding e Campanhas Visuais de Alto Impacto.</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn-primary">VER PORTFÓLIO →</a>
+                    <a href="#contato" class="btn-secondary">SOLICITAR ORÇAMENTO</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1542744094-3a31243264d0?q=80&w=800&auto=format&fit=crop" alt="Designer trabalhando">
             </div>
         </div>
     </header>
 
-    <!-- ================= HERO ================= -->
-    <section class="hero">
-        <div class="container hero-content">
-            <div class="hero-text">
-                <p class="highlight">Olá eu sou</p>
-                <h1>Matheus<br>Gonçalves</h1>
-                <p>
-                    Crio identidades visuais que inspiram movimento,
-                    energia e performance para marcas e negócios esportivos.
-                </p>
-                <a href="#portfolio" class="btn-primary">Ver portfólio</a>
-            </div>
-
-            <div class="hero-image">
-                <img src="images/hero.png" alt="Matheus Gonçalves">
-            </div>
+    <!-- SOBRE MIM -->
+    <section id="sobre" class="about-section">
+        <div class="section-header">
+            <span class="sec-number">01</span>
+            <span class="sec-subtitle">O DESIGNER POR TRÁS DO JOGO</span>
         </div>
-    </section>
-
-    <!-- ================= SOBRE ================= -->
-    <section class="sobre" id="sobre">
-        <div class="container sobre-content">
-            <div class="sobre-image">
-                <img src="images/sobre.png" alt="Sobre Matheus">
+        <h2 class="section-title">SOBRE MIM</h2>
+        
+        <div class="about-grid">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop" alt="Matheus Gonçalves">
             </div>
-
-            <div class="sobre-text">
-                <h2>SOBRE MIM</h2>
-                <p>
-                    Sou designer e UX designer com foco no universo esportivo.
-                    Crio identidades visuais e experiências digitais que unem estratégia,
-                    criatividade e propósito.
-                </p>
-                <p>
-                    Sou apaixonado por design e performance,
-                    acredito que cada projeto é uma oportunidade de conectar emoção,
-                    estética e resultado.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ================= PORTFÓLIO ================= -->
-    <section class="portfolio" id="portfolio">
-        <div class="container">
-            <h2 class="section-title">PORTFÓLIO</h2>
-
-            <div class="portfolio-grid">
-                <div class="card">
-                    <div class="card-image"></div>
-                    <div class="card-info">
-                        <h3>Nome do Projeto</h3>
-                        <p>Identidade visual</p>
-                        <button class="btn-secondary">Ver case completo</button>
+            <div class="about-info">
+                <h3>Estratégia, estética e paixão pelo esporte em cada movimento visual.</h3>
+                <p>Crio identidades que competem pela atenção e ficam na memória. Minha experiência une pensamento estratégico e execução de alto nível para desenvolver Branding, Social Media, Campanhas, Key Visual, Identidade Visual, Design para Eventos e Marketing Esportivo.</p>
+                
+                <div class="stats-grid">
+                    <div class="stat-box">
+                        <h4>+100</h4>
+                        <span>PROJETOS</span>
                     </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-image"></div>
-                    <div class="card-info">
-                        <h3>Nome do Projeto</h3>
-                        <p>Social Media</p>
-                        <button class="btn-secondary">Ver case completo</button>
+                    <div class="stat-box">
+                        <h4>+20</h4>
+                        <span>CLIENTES</span>
+                    </div>
+                    <div class="stat-box">
+                        <h4>5</h4>
+                        <span>ANOS DE EXPERIÊNCIA</span>
+                    </div>
+                    <div class="stat-box">
+                        <h4>100%</h4>
+                        <span>COMPROMETIMENTO</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ================= SERVIÇOS ================= -->
-    <section class="servicos" id="servicos">
-        <div class="container">
-            <h2 class="section-title">SERVIÇOS</h2>
+    <!-- TRABALHOS EM DESTAQUE -->
+    <section id="portfolio" class="portfolio-section">
+        <div class="section-header">
+            <span class="sec-number">02</span>
+            <span class="sec-subtitle">HALL DA FAMA</span>
+        </div>
+        <h2 class="section-title">TRABALHOS EM DESTAQUE</h2>
 
-            <div class="servicos-grid">
-                <div class="servico-box">Identidade Visual</div>
-                <div class="servico-box">Materiais Gráficos</div>
-                <div class="servico-box">Branding</div>
-                <div class="servico-box">Social Media</div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-filter="all">TODOS</button>
+            <button class="filter-btn" data-filter="branding">BRANDING</button>
+            <button class="filter-btn" data-filter="social">SOCIAL MEDIA</button>
+            <button class="filter-btn" data-filter="eventos">EVENTOS</button>
+            <button class="filter-btn" data-filter="esportivo">ESPORTIVO</button>
+        </div>
+
+        <div class="portfolio-grid">
+            <!-- Item 1 -->
+            <div class="portfolio-item" data-category="esportivo">
+                <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=600&auto=format&fit=crop" alt="Estádio de Futebol">
+                <div class="portfolio-overlay">
+                    <span class="card-tag">ESPORTIVO</span>
+                    <h3>ESTÁDIO EM FESTA</h3>
+                    <a href="#" class="card-link">VER PROJETO ↗</a>
+                </div>
             </div>
-
-            <a href="#portfolio" class="btn-primary center-btn">Ver portfólio</a>
+            <!-- Item 2 -->
+            <div class="portfolio-item" data-category="branding">
+                <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?q=80&w=600&auto=format&fit=crop" alt="Carro de Corrida">
+                <div class="portfolio-overlay">
+                    <span class="card-tag">BRANDING</span>
+                    <h3>VELOCITY GP</h3>
+                    <a href="#" class="card-link">VER PROJETO ↗</a>
+                </div>
+            </div>
+            <!-- Item 3 -->
+            <div class="portfolio-item" data-category="eventos">
+                <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?q=80&w=600&auto=format&fit=crop" alt="Show/Evento">
+                <div class="portfolio-overlay">
+                    <span class="card-tag">EVENTOS</span>
+                    <h3>ARENA SHOW</h3>
+                    <a href="#" class="card-link">VER PROJETO ↗</a>
+                </div>
+            </div>
+            <!-- Item 4 -->
+            <div class="portfolio-item" data-category="social">
+                <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?q=80&w=600&auto=format&fit=crop" alt="Basquete">
+                <div class="portfolio-overlay">
+                    <span class="card-tag">SOCIAL MEDIA</span>
+                    <h3>DUNK MASTER</h3>
+                    <a href="#" class="card-link">VER PROJETO ↗</a>
+                </div>
+            </div>
+            <!-- Item 5 -->
+            <div class="portfolio-item" data-category="eventos">
+                <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?q=80&w=600&auto=format&fit=crop" alt="Arena Esportiva">
+                <div class="portfolio-overlay">
+                    <span class="card-tag">EVENTOS</span>
+                    <h3>GLOBAL ARENA</h3>
+                    <a href="#" class="card-link">VER PROJETO ↗</a>
+                </div>
+            </div>
+            <!-- Item 6 -->
+            <div class="portfolio-item" data-category="branding">
+                <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=600&auto=format&fit=crop" alt="Camisa Esportiva">
+                <div class="portfolio-overlay">
+                    <span class="card-tag">BRANDING</span>
+                    <h3>JERSEY CONCEPT</h3>
+                    <a href="#" class="card-link">VER PROJETO ↗</a>
+                </div>
+            </div>
         </div>
     </section>
 
-    <!-- ================= CONTATO ================= -->
-    <section class="contato" id="contato">
-        <div class="container">
-            <h2 class="section-title">CONTATO</h2>
+    <!-- SERVIÇOS DE ALTA PERFORMANCE -->
+    <section id="servicos" class="services-section">
+        <div class="section-header">
+            <span class="sec-number">03</span>
+            <span class="sec-subtitle">O PLAYBOOK</span>
+        </div>
+        <h2 class="section-title">SERVIÇOS DE ALTA PERFORMANCE</h2>
 
-            <div class="contato-grid">
-                <a href="#" class="contato-box">LinkedIn</a>
-                <a href="#" class="contato-box">Instagram</a>
-                <a href="#" class="contato-box">Behance</a>
-                <a href="#" class="contato-box">E-mail</a>
+        <div class="services-list">
+            <div class="service-row">
+                <span class="serv-num">01</span>
+                <div class="serv-name">🎨 IDENTIDADE VISUAL</div>
+                <div class="serv-desc">Marcas memoráveis, consistentes e prontas para competir.</div>
+                <span class="serv-arrow">↗</span>
+            </div>
+            <div class="service-row">
+                <span class="serv-num">02</span>
+                <div class="serv-name">🔗 SOCIAL MEDIA</div>
+                <div class="serv-desc">Conteúdo visual que para o scroll e move torcidas.</div>
+                <span class="serv-arrow">↗</span>
+            </div>
+            <div class="service-row">
+                <span class="serv-num">03</span>
+                <div class="serv-name">🖥️ KEY VISUAL</div>
+                <div class="serv-desc">Conceitos centrais fortes para campanhas de alto impacto.</div>
+                <span class="serv-arrow">↗</span>
+            </div>
+            <div class="service-row">
+                <span class="serv-num">04</span>
+                <div class="serv-num">04</div>
+                <div class="serv-name">🖨️ MATERIAIS IMPRESSOS</div>
+                <div class="serv-desc">Peças físicas com acabamento, presença e precisão.</div>
+                <span class="serv-arrow">↗</span>
+            </div>
+            <div class="service-row">
+                <span class="serv-num">05</span>
+                <div class="serv-name">📢 PUBLICIDADE</div>
+                <div class="serv-desc">Campanhas que conectam estratégia, mensagem e emoção.</div>
+                <span class="serv-arrow">↗</span>
+            </div>
+            <div class="service-row">
+                <span class="serv-num">06</span>
+                <div class="serv-name">🏆 DESIGN ESPORTIVO</div>
+                <div class="serv-desc">Identidades para atletas, clubes, ligas e competições.</div>
+                <span class="serv-arrow">↗</span>
+            </div>
+            <div class="service-row">
+                <span class="serv-num">07</span>
+                <div class="serv-name">🎬 MOTION GRAPHICS</div>
+                <div class="serv-desc">Movimento que amplifica narrativa, ritmo e alcance.</div>
+                <span class="serv-arrow">↗</span>
             </div>
         </div>
     </section>
+
+    <!-- CTA / CONTATO -->
+    <section id="contato" class="cta-section">
+        <div class="section-header">
+            <span class="sec-number">04</span>
+            <span class="sec-subtitle">A PRÓXIMA VITÓRIA</span>
+        </div>
+        <h2 class="section-title">VAMOS TRABALHAR JUNTOS?</h2>
+
+        <div class="cta-container">
+            <div class="cta-info">
+                <p>Seu próximo projeto merece entrar em campo com estratégia, personalidade e impacto.</p>
+                <ul class="social-links-list">
+                    <li><a href="#">WHATSAPP <span>↗</span></a></li>
+                    <li><a href="#">INSTAGRAM <span>↗</span></a></li>
+                    <li><a href="#">LINKEDIN <span>↗</span></a></li>
+                    <li><a href="#">BEHANCE <span>↗</span></a></li>
+                    <li><a href="#">EMAIL <span>↗</span></a></li>
+                </ul>
+            </div>
+            <form class="cta-form" onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+                <div class="form-group-row">
+                    <div class="form-group">
+                        <label>NOME</label>
+                        <input type="text" placeholder="Seu nome" required>
+                    </div>
+                    <div class="form-group">
+                        <label>EMAIL</label>
+                        <input type="email" placeholder="voce@email.com" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>TELEFONE</label>
+                    <input type="text" placeholder="(00) 00000-0000">
+                </div>
+                <div class="form-group">
+                    <label>MENSAGEM</label>
+                    <textarea placeholder="Conte um pouco sobre o seu projeto" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">SOLICITAR PROJETO ✈</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo-area">
+                <span class="logo-box">MG</span>
+                <span class="footer-name">MATHEUS GONÇALVES <span class="footer-tag">DESIGN ESPORTIVO</span></span>
+            </div>
+            <div class="footer-socials">
+                <a href="#">INSTAGRAM</a>
+                <a href="#">BEHANCE</a>
+                <a href="#" id="back-to-top">↑</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Matheus Gonçalves. Todos os direitos reservados.</p>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>
