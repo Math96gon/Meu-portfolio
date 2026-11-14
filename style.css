@@ -1,0 +1,228 @@
+/* ================= RESET BÁSICO ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Teko', sans-serif;
+    font-family: 'Poppins', sans-serif;
+    font-style: italic;
+    background-color: #071b3a;
+    color: #fff;
+}
+
+h1, h2, .section-title {
+    font-family: 'Teko', sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+p, .subtitulo {
+    font-family: 'Poppins', sans-serif;
+}
+
+.subtitulo {
+    font-style: italic;
+}
+
+/* ================= CONTAINER PADRÃO ================= */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ================= HEADER ================= */
+.header {
+    background-color: #071b3a;
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu-toggle {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ================= HERO ================= */
+.hero {
+    padding: 120px 0 80px;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 10px 0;
+}
+
+.highlight {
+    color: #ff004f;
+}
+
+.hero-image img {
+    width: 350px;
+}
+
+/* ================= BOTÕES ================= */
+.btn-primary {
+    background: #ff004f;
+    padding: 12px 24px;
+    color: #fff;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.btn-secondary {
+    background: #ff004f;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* ================= SOBRE ================= */
+.sobre {
+    background-color: #ff004f;
+    padding: 80px 0;
+}
+
+.sobre-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* ================= PORTFÓLIO ================= */
+.portfolio {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.card {
+    background: #0e2a55;
+    padding: 20px;
+}
+
+/* ================= SERVIÇOS ================= */
+.servicos {
+    background: #ff004f;
+    padding: 80px 0;
+}
+
+.servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.servico-box {
+    background: #071b3a;
+    padding: 40px;
+    text-align: center;
+}
+
+/* ================= CONTATO ================= */
+.contato {
+    padding: 80px 0;
+}
+
+.contato-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.contato-box {
+    border: 2px solid #ff004f;
+    padding: 30px;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* ================= RESPONSIVO ================= */
+
+/* TABLET */
+@media (max-width: 1024px) {
+    .hero-content,
+    .sobre-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .servicos-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #071b3a;
+        position: absolute;
+        top: 70px;
+        right: 20px;
+        padding: 20px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .contato-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .servicos-grid {
+        grid-template-columns: 1fr;
+    }
+}
