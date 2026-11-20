@@ -31,6 +31,10 @@ header {
     border-bottom: 1px solid rgba(255,255,255,0.05);
 }
 
+header#inicio {
+  border-bottom: 1px solid rgb(255, 255, 255); /* <-- E aqui também */
+}
+
 .nav-container {
     display: flex;
     justify-content: space-between;
@@ -44,6 +48,10 @@ header {
     font-weight: 800;
     font-size: 1.2rem;
     border-radius: 4px;
+}
+
+header#inicio {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .desktop-menu {
