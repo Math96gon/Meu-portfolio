@@ -591,19 +591,30 @@ footer {
 }
 
 /* RESPONSIVIDADE */
-@media (max-width: 968px) {
+@media (max-width: 900px) {
     .hero-content, .about-grid, .cta-container {
+        display: grid;
         grid-template-columns: 1fr;
+        gap: 32px;
         text-align: center;
     }
     .hero-buttons {
         justify-content: center;
+        flex-wrap: wrap;
     }
-    .hero-image img {
+    .hero-image {
         width: 100%;
         max-width: 400px;
-        height: auto;
+        height: 0 auto;
     }
+
+    .hero-image img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    }
+
     .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
     }
