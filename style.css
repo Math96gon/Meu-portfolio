@@ -41,14 +41,36 @@ header#inicio {
     align-items: center;
 }
 
-.logo span {
-    background-color: var(--primary-red);
-    color: white;
-    padding: 8px 12px;
-    font-weight: 800;
-    font-size: 1.2rem;
-    border-radius: 4px;
+
+
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
 }
+
+.logo-badge {
+  background-color: var(--primary-red);
+  color: white;
+  padding: 8px 12px;
+  font-weight: 800;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  line-height: 1;
+}
+
+.logo-text {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+
 
 header#inicio {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
